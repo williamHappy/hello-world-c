@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		E4D85BB628A8F66600C5E343 /* main.c in Sources */ = {isa = PBXBuildFile; fileRef = E4D85BB528A8F66600C5E343 /* main.c */; };
+		E4D85BBF28A912E500C5E343 /* first.c in Sources */ = {isa = PBXBuildFile; fileRef = E4D85BBE28A912E500C5E343 /* first.c */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -25,6 +26,8 @@
 /* Begin PBXFileReference section */
 		E4D85BB228A8F66600C5E343 /* hello-world-c */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "hello-world-c"; sourceTree = BUILT_PRODUCTS_DIR; };
 		E4D85BB528A8F66600C5E343 /* main.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = main.c; sourceTree = "<group>"; };
+		E4D85BBD28A912E500C5E343 /* first.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = first.h; sourceTree = "<group>"; };
+		E4D85BBE28A912E500C5E343 /* first.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = first.c; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -41,6 +44,7 @@
 		E4D85BA928A8F66600C5E343 = {
 			isa = PBXGroup;
 			children = (
+				E4D85BBC28A9124800C5E343 /* c-2.1 */,
 				E4D85BB428A8F66600C5E343 /* hello-world-c */,
 				E4D85BB328A8F66600C5E343 /* Products */,
 			);
@@ -60,6 +64,15 @@
 				E4D85BB528A8F66600C5E343 /* main.c */,
 			);
 			path = "hello-world-c";
+			sourceTree = "<group>";
+		};
+		E4D85BBC28A9124800C5E343 /* c-2.1 */ = {
+			isa = PBXGroup;
+			children = (
+				E4D85BBD28A912E500C5E343 /* first.h */,
+				E4D85BBE28A912E500C5E343 /* first.c */,
+			);
+			path = "c-2.1";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -119,6 +132,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E4D85BBF28A912E500C5E343 /* first.c in Sources */,
 				E4D85BB628A8F66600C5E343 /* main.c in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
